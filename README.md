@@ -64,7 +64,7 @@
 <div align="center">
   <img src="./assets/languages.svg" width="100%" alt="Language Distribution Telemetry"/>
 </div>
-<!-- regenerated: 2026-11-29 -->
+<!-- regenerated: 2026-11-30 -->
 <!-- AUTO:END -->
 
 ---
