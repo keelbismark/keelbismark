@@ -1,8 +1,8 @@
-name: refresh profile
+name: refresh project metrics
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -16,14 +16,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: install deps
-        run: pip install -r requirements.txt
-      - name: regenerate assets
+      - name: refresh README metrics
         run: python update.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: commit changes
         run: |
           git config user.name "keelbismark-bot"
           git config user.email "contact@keelbismark.space"
-          git add -A
-          git diff --cached --quiet || git commit -m "chore: refresh profile data [skip ci]"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: refresh project metrics [skip ci]"
           git push
