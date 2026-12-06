@@ -26,40 +26,20 @@ def render(theme):
                 f'viewBox="0 0 800 {height}" role="img"><title>{escape(title)}</title>'
                 f'<rect width="800" height="{height}" fill="{bg}"/>' + ''.join(elements) + '</svg>\n')
 
-    hero = [text(38, 39, 'KEELBISMARCK / INDEPENDENT DEVELOPER', 11, muted, 'mono', 'letter-spacing="1.1"'),
-            rule(38, 57, 762, 57),
-            text(34, 134, 'KeelBismarck', 68, ink, 'serif'),
-            text(38, 192, 'From the interface', 37, ink, 'serif'),
-            text(38, 236, 'to the infrastructure.', 37, accent, 'serif', 'font-style="italic"'),
-            text(38, 292, 'Web. Native. Automation. Systems.', 17, muted),
-            rule(38, 326, 762, 326),
-            text(38, 355, 'ONE PROBLEM. EVERY LAYER.', 11, muted, 'mono', 'letter-spacing="1.5"')]
+    hero = [rule(38, 38, 762, 38),
+            text(34, 120, 'KeelBismarck', 68, ink, 'serif'),
+            text(38, 183, 'From the interface', 37, ink, 'serif'),
+            text(38, 227, 'to the infrastructure.', 37, accent, 'serif', 'font-style="italic"'),
+            rule(38, 273, 762, 273)]
     # A continuous folded line: the same thread travels across different layers.
     hero += ['<g fill="none" stroke="' + line + '" stroke-width="1">',
-             '<path d="M637 95 L727 147 L727 250 L637 302 L547 250 L547 147 Z"/>',
-             '<path d="M547 147 L637 198 L727 147 M637 198 L637 302"/>',
-             '<path d="M592 121 L682 173 L682 276 M547 198 L637 250 L727 198"/>', '</g>',
-             f'<path d="M592 121 L637 147 L637 198 L682 224 L682 276" fill="none" stroke="{accent}" stroke-width="2.5"/>']
-    for x, y in [(592, 121), (637, 198), (682, 276)]:
+             '<path d="M637 67 L727 119 L727 222 L637 274 L547 222 L547 119 Z"/>',
+             '<path d="M547 119 L637 170 L727 119 M637 170 L637 274"/>',
+             '<path d="M592 93 L682 145 L682 248 M547 170 L637 222 L727 170"/>', '</g>',
+             f'<path d="M592 93 L637 119 L637 170 L682 196 L682 248" fill="none" stroke="{accent}" stroke-width="2.5"/>']
+    for x, y in [(592, 93), (637, 170), (682, 248)]:
         hero.append(f'<circle cx="{x}" cy="{y}" r="4" fill="{bg}" stroke="{accent}" stroke-width="2"/>')
-    ROOT.joinpath(f'portrait-{theme}.svg').write_text(canvas(382, 'KeelBismarck — from the interface to the infrastructure', hero), encoding='utf-8')
-
-    practice = [text(38, 36, 'HOW I THINK ABOUT SOFTWARE', 11, muted, 'mono', 'letter-spacing="1.5"'),
-                rule(38, 55, 762, 55)]
-    rows = [ ('01', 'The interaction', 'Interfaces with their own character.', 'TypeScript / Kotlin / C#'),
-             ('02', 'The machinery', 'State, workflows and integrations.', 'Python / Go / PostgreSQL'),
-             ('03', 'The foundation', 'Transport, tooling and simulation.', 'Rust / Java / Linux') ]
-    for i, (number, title, description, stack) in enumerate(rows):
-        y = 98 + i * 108
-        practice += [text(38, y, number, 13, accent, 'mono'),
-                     text(86, y, title, 27, ink, 'serif'),
-                     text(86, y + 28, description, 16, muted),
-                     text(86, y + 50, stack, 12, muted, 'mono'),
-                     rule(38, y + 72, 762, y + 72)]
-    practice += [rule(716, 88, 716, 335, accent)]
-    for y in (91, 199, 307):
-        practice.append(f'<circle cx="716" cy="{y}" r="5" fill="{bg}" stroke="{accent}" stroke-width="2"/>')
-    ROOT.joinpath(f'practice-{theme}.svg').write_text(canvas(398, 'One practice, across the whole system', practice), encoding='utf-8')
+    ROOT.joinpath(f'portrait-{theme}.svg').write_text(canvas(300, 'KeelBismarck — from the interface to the infrastructure', hero), encoding='utf-8')
 
 
 if __name__ == '__main__':

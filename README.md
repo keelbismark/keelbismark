@@ -1,23 +1,20 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg">
-  <img src="assets/portrait-light.svg" width="100%" alt="KeelBismarck. Independent developer. From the interface to the infrastructure. Web, native applications, automation and systems.">
+  <img src="assets/portrait-light.svg" width="100%" alt="KeelBismarck — from the interface to the infrastructure.">
 </picture>
 
-I tend to follow a problem across the whole system. A bot leads to a payment service; a service needs a client; a client needs a reliable network layer. I enjoy making those parts fit together — and giving the result a visual identity of its own.
+I build software that brings several worlds together: a Telegram bot and the service behind it, a native client and its network layer, a small tool and the workflow around it. I like following an idea all the way through, from how it feels to use to how it behaves when something goes wrong.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/practice-dark.svg">
-  <img src="assets/practice-light.svg" width="100%" alt="My practice: interfaces in TypeScript, Kotlin and C#; services in Python and Go; systems and tooling in Rust and Java. Interaction, state and transport are connected parts of the same product.">
-</picture>
+My work spans web products, Android and Windows apps, automation, network utilities and simulation. Visual identity matters to me too: the typography, the feedback and the details that make an interface feel like it belongs to the product.
 
-My work moves between Telegram automation, web products, Android and Windows applications, network utilities and simulation. I choose the language for the part: Python for orchestration, TypeScript for the web, Kotlin and C# for native clients, Go and Rust when the system needs closer attention.
+**Tools I reach for** &nbsp; Python · TypeScript · Kotlin · C# · Go · Rust · PostgreSQL · Linux
 
-I care about the details on both sides of the screen: typography and feedback, state transitions and failure handling. Building the interface and understanding what happens underneath it belong to the same job.
+**A closer look** &nbsp; [OpenAntigravity](https://github.com/keelbismark/OpenAntigravity) · [TG WS Proxy for Android](https://github.com/keelbismark/tg-ws-proxy-android)
 
 ---
 
-**Around the work** &nbsp; Arch Linux · Windows · self-hosted services
+I’m interested in building useful tools, connected services and thoughtful interfaces. If you’re working on something along those lines, let’s talk.
 
-**Say hello** &nbsp; [Telegram](https://t.me/bismark_dev) · [Email](mailto:contact@keelbismark.space)
+**Get in touch** &nbsp; [Telegram](https://t.me/bismark_dev) · [Email](mailto:contact@keelbismark.space)
 
 <sub>KeelBismarck · Moscow, UTC+3</sub>
