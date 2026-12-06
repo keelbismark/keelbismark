@@ -78,7 +78,6 @@ METRICS: dict[str, Callable[[], int]] = {
     "oag_releases": lambda: release_count("OpenAntigravity"),
     "tgws_downloads": lambda: release_downloads("tg-ws-proxy-android"),
     "tgws_stars": lambda: stars("tg-ws-proxy-android"),
-    "ftb_downloads": lambda: release_downloads("ftb-skies-2-aero-ru"),
 }
 
 
