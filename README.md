@@ -1,39 +1,23 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="KeelBismarck — full-stack and systems engineer, Moscow, UTC+3">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg">
+  <img src="assets/portrait-light.svg" width="100%" alt="KeelBismarck. Independent developer. From the interface to the infrastructure. Web, native applications, automation and systems.">
 </picture>
 
-I build products end to end: Telegram bots with payments and admin panels, Android and Windows clients, network tools that keep working on restricted connections, and tooling for AI coding agents. Several of these projects serve real users every day, so I care about tests, clear failure modes and boring deploys.
+I tend to follow a problem across the whole system. A bot leads to a payment service; a service needs a client; a client needs a reliable network layer. I enjoy making those parts fit together — and giving the result a visual identity of its own.
 
-Open to full-time and contract work. [Telegram](https://t.me/bismark_dev) · [contact@keelbismark.space](mailto:contact@keelbismark.space) · Discord `justkeel.6707`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/practice-dark.svg">
+  <img src="assets/practice-light.svg" width="100%" alt="My practice: interfaces in TypeScript, Kotlin and C#; services in Python and Go; systems and tooling in Rust and Java. Interaction, state and transport are connected parts of the same product.">
+</picture>
 
-## Open source
+My work moves between Telegram automation, web products, Android and Windows applications, network utilities and simulation. I choose the language for the part: Python for orchestration, TypeScript for the web, Kotlin and C# for native clients, Go and Rust when the system needs closer attention.
 
-| Project | What it does | Built with | Usage |
-| :--- | :--- | :--- | :--- |
-| [**Q.E.D.**](https://github.com/keelbismark/qed) | Engineering rules for AI coding agents and a zero-dependency CLI (`npx qed-standard check`) that mechanically checks 12 of them: empty catches, requests without timeouts, hardcoded secrets | JavaScript, Node.js | <!--m:qed_npm-->1,490<!--/m--> npm downloads last month |
-| [**OpenAntigravity**](https://github.com/keelbismark/OpenAntigravity) | Portable utility that routes only Google Antigravity's model traffic through a proxy and picks the fastest node by latency; the rest of the system stays direct | Rust | <!--m:oag_downloads-->462<!--/m--> downloads across <!--m:oag_releases-->42<!--/m--> releases |
-| [**tg-ws-proxy-android**](https://github.com/keelbismark/tg-ws-proxy-android) | Android app that bypasses Telegram throttling through WebSocket and Fake TLS without a VPN; the network core is written in Go and shipped as a shared library | Go, Kotlin | <!--m:tgws_downloads-->190<!--/m--> APK downloads, <!--m:tgws_stars-->4<!--/m--> stars |
-| [**vldtech-mcp**](https://github.com/keelbismark/vldtech-mcp) | MCP server that lets AI assistants search a catalog of free tiers, trials and promo codes with filters and a TTL cache | TypeScript | |
-| [**AuthNotMeTG**](https://github.com/keelbismark/AuthNotMeTG) | Two-factor login for Paper/Spigot servers through a Telegram bot, with trusted devices, recovery codes and a plugin API | Java | |
+I care about the details on both sides of the screen: typography and feedback, state transitions and failure handling. Building the interface and understanding what happens underneath it belong to the same job.
 
-## Products in private repositories
+---
 
-The source code is closed. I can walk through it on a call.
+**Around the work** &nbsp; Arch Linux · Windows · self-hosted services · AI-assisted development
 
-- **Bismark VPN** — a VPN subscription service: an aiogram bot, a FastAPI backend, a Vue 3 admin panel and Telegram WebApp, PostgreSQL, Redis and encrypted backups to S3, covered by 971 pytest tests.
-- **BismarkVPN Client** — a Windows client for the same service on .NET 8 and WPF. It imports subscriptions, generates the proxy core config and keeps per-node statistics in SQLite.
-- **LidFlow** — lead qualification SaaS for small businesses in Russia, built on Next.js 16, Prisma and PostgreSQL with YooKassa recurring payments.
-- **keel/shop** — a digital goods storefront with a Next.js front end, a plain Node.js API and a Telegram checkout bot that delivers orders automatically.
-- **locksim-tui** — a pin tumbler lock simulator in Rust with a 0.5 ms physics step. The picking state machine sees only sensor readings through a hardware abstraction layer.
+**Say hello** &nbsp; [Telegram](https://t.me/bismark_dev) · [Email](mailto:contact@keelbismark.space)
 
-## Stack
-
-| Area | Tools |
-| :--- | :--- |
-| Languages | Python, TypeScript, Kotlin, Go, Rust, C#, Java |
-| Backend | FastAPI, aiogram, Telethon, Node.js, PostgreSQL, Redis |
-| Clients | Next.js, React, Vue 3, Jetpack Compose, WPF, ratatui |
-| Operations | Docker Compose, Caddy, Traefik and Dokploy, GitHub Actions, Arch Linux |
-
-<sub>Usage numbers refresh weekly from the GitHub and npm APIs via <a href="update.py">update.py</a>. Last change: <!--m:updated-->2026-12-07<!--/m-->.</sub>
+<sub>KeelBismarck · Moscow, UTC+3</sub>
