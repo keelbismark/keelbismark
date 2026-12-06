@@ -16,7 +16,7 @@ I care about the details on both sides of the screen: typography and feedback, s
 
 ---
 
-**Around the work** &nbsp; Arch Linux · Windows · self-hosted services · AI-assisted development
+**Around the work** &nbsp; Arch Linux · Windows · self-hosted services
 
 **Say hello** &nbsp; [Telegram](https://t.me/bismark_dev) · [Email](mailto:contact@keelbismark.space)
 
